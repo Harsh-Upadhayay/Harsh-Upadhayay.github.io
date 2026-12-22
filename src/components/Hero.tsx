@@ -68,7 +68,7 @@ export default function Hero() {
                   Backends that scale. <span className="italic font-light">Bills that don't.</span>
                 </h1>
                 <p className="font-editorial text-lg sm:text-2xl text-[#1a1a1a]/80 leading-relaxed font-light italic mt-6 max-w-3xl">
-                  Backend &amp; cloud engineer with 3+ years building Python services and AWS infrastructure, from a KMS-encrypted password manager to a B2B SaaS scraping API. Five AWS certifications, two at Professional tier.
+                  Backend &amp; cloud engineer with 3+ years building distributed pipelines and production AWS infrastructure for enterprise clients including Sony. Five AWS certifications, two at Professional tier.
                 </p>
               </div>
 
@@ -95,7 +95,7 @@ export default function Hero() {
                 <div>
                   <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#1a1a1a]/60 block mb-3 font-bold">Current Status</span>
                   <p className="text-sm leading-relaxed text-[#1a1a1a]/80 font-sans font-light">
-                    Available for backend &amp; cloud engineering roles. Holds both Professional-tier AWS exams. Currently at SMS DataTech in Tokyo, working on Python/Django backends, Terraform and CDK infrastructure, and AWS cost.
+                    Available for backend &amp; cloud engineering roles. Holds both Professional-tier AWS exams. Specialised in distributed scraping engines, async pipelines, and cloud FinOps.
                   </p>
                 </div>
 

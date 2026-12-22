@@ -3,7 +3,7 @@ import type { PersonalInfo } from '../types';
 export const personalInfo: PersonalInfo = {
   name: "Harsh Upadhayay",
   tagline: "Backend & Cloud Engineer · 5× AWS Certified (2 Professional) · Tokyo",
-  summary: "Backend & Cloud Engineer with 3+ years of experience designing, building and operating fault-tolerant Python systems on AWS, from a KMS-encrypted password manager and a B2B SaaS API to large-scale data-collection pipelines. Cut AWS costs by $1,300+/month. Terraform, AWS CDK and CI/CD at work; Kubernetes and Argo CD in my homelab.",
+  summary: "I build distributed backend systems and data pipelines on AWS — and I cut the bill to match. Over 3+ years at SMS DataTech in Tokyo I co-designed an AI scraping platform, ran production infrastructure for enterprise clients including Sony, and pulled cloud spend down by $1,300+/month. Five AWS certifications, including both Professional-tier exams.",
   resumeUrl: "/Harsh_Upadhayay_CV.pdf",
   contact: {
     email: "harshupadhayay906@gmail.com",
