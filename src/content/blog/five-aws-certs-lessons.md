@@ -14,7 +14,7 @@ I passed all five certifications across roughly 14 months — starting toward th
 1. **AWS Solutions Architect Associate (SAA)** — 90%
 2. **AWS SysOps Administrator Associate (SOA)** — 88%
 3. **AWS Developer Associate (DVA)** — 86%
-4. **AWS DevOps Engineer Professional (DOP)** — 86%
+4. **AWS DevOps Engineer Professional (DOP)** — 88%
 5. **AWS Solutions Architect Professional (SAP)** — 86%
 
 SAA first because it gives the broadest map of the AWS ecosystem. SAP last because it's the hardest and by that point I was managing real infrastructure at work, which made the exam scenarios feel far less abstract.

@@ -393,7 +393,7 @@ export default function Hero() {
                       <span>• DevOps Pro</span>
                       <span className={`font-bold px-1.5 py-0.2 rounded ${
                         designMode === 'swiss' ? 'bg-zinc-800 text-zinc-100' : 'bg-current/10'
-                      }`}>VERIFIED (86%)</span>
+                      }`}>VERIFIED (88%)</span>
                     </div>
                     <div className="flex items-center justify-between">
                       <span>• Solutions Architect Assoc</span>
