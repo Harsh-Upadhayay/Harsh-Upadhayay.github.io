@@ -9,15 +9,15 @@ summary: "Honest reflection on going from zero AWS certs to Associate × 3 + Pro
 
 ## The Sequence
 
-I passed all five certifications across roughly 14 months — starting toward the end of my B.Tech at IIIT Nagpur and continuing into my first year at SMS DataTech in Tokyo. The order wasn't random:
+I passed all five certifications in about nine months, from June 2025 to April 2026, while working full-time at SMS DataTech in Tokyo. The order wasn't random:
 
 1. **AWS Solutions Architect Associate (SAA)** — 90%
 2. **AWS SysOps Administrator Associate (SOA)** — 88%
 3. **AWS Developer Associate (DVA)** — 86%
-4. **AWS DevOps Engineer Professional (DOP)** — 88%
-5. **AWS Solutions Architect Professional (SAP)** — 86%
+4. **AWS Solutions Architect Professional (SAP)** — 86%
+5. **AWS DevOps Engineer Professional (DOP)** — 88%
 
-SAA first because it gives the broadest map of the AWS ecosystem. SAP last because it's the hardest and by that point I was managing real infrastructure at work, which made the exam scenarios feel far less abstract.
+SAA first because it gives the broadest map of the AWS ecosystem. The two Professional exams last because they're the hardest, and by that point I was managing real infrastructure at work, which made the exam scenarios feel far less abstract.
 
 ---
 
@@ -27,7 +27,7 @@ SAA first because it gives the broadest map of the AWS ecosystem. SAP last becau
 | :--- | :--- | :--- | :--- |
 | **Solutions Architect Associate** | Broad AWS service overview, standard design patterns | 3/5 | Good foundation for vocabulary and mental models |
 | **Developer Associate** | Serverless, DynamoDB, IAM, CI/CD | 3.5/5 | Highly practical for backend engineers |
-| **SysOps Administrator** | CloudWatch, CloudFormation, networking — includes a hands-on lab | 4/5 | Strong for operational troubleshooting |
+| **SysOps Administrator** | CloudWatch, CloudFormation, networking | 4/5 | Strong for operational troubleshooting |
 | **DevOps Professional** | Zero-downtime deployments, multi-account, complex pipelines | 4.5/5 | Directly applicable to building stable CI/CD at scale |
 | **Solutions Architect Professional** | Complex integrations, hybrid cloud, migration, cost, security | 5/5 | The most demanding — forces architectural depth |
 
