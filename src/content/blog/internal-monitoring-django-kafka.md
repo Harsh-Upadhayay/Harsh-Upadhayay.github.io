@@ -1,5 +1,5 @@
 ---
-title: "Reducing MTTD from 30 Minutes to 1 Minute: Building an Internal Monitoring Tool with Django and Kafka"
+title: "Reducing MTTD from 1 Day to Under a Minute: Building an Internal Monitoring Tool with Django and Kafka"
 slug: internal-monitoring-django-kafka
 tags: [Django, Apache Kafka, Observability, Backend]
 date: "February 12, 2026"
@@ -11,7 +11,7 @@ summary: "How I built PoGo, an internal monitoring platform for a distributed sc
 
 At SMS DataTech we run 20+ production servers with 40+ concurrent Scrapy spiders delivering critical datasets to clients like Sony. Originally there was no centralised logging. If a spider got blocked or crashed, we found out one of two ways: a developer manually SSH'd into the server to check, or the client emailed us about missing data.
 
-Mean Time to Detect was over 30 minutes — often longer. I built PoGo to close that gap.
+Mean Time to Detect was about a day. I built PoGo to close that gap.
 
 ---
 
@@ -70,6 +70,6 @@ Centralised metrics are only useful if they surface problems without requiring s
 
 ## Results
 
-- **MTTD: 30 min → under 1 min.** Failures are caught the second a spider closes with anomalous output.
+- **MTTD: 1 day → under 1 min.** Failures are caught the second a spider closes with anomalous output.
 - **MTTR reduced by 30 min per incident.** Engineers no longer parse raw logs across 20 servers — PoGo shows the stack trace on a single screen.
 - **Escaped defects: zero.** Every data quality issue is caught internally before the daily scheduled delivery to clients.
