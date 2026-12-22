@@ -9,8 +9,9 @@ export const certifications: Certification[] = [
   },
   {
     name: "AWS DevOps Professional",
-    score: "86%",
-    badge_url: "https://www.credly.com/badges/282db828-50e2-42df-967c-f4855bf0985b/public_url"
+    score: "88%",
+    badge_url: "https://www.credly.com/badges/282db828-50e2-42df-967c-f4855bf0985b/public_url",
+    certificate_url: "https://harsh-upadhayay.github.io/portfolio_assets/aws-devops-professional.pdf"
   },
   {
     name: "AWS Solutions Architect Associate",
