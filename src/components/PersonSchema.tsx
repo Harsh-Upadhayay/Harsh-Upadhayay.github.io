@@ -36,8 +36,10 @@ export default function PersonSchema() {
         "Serverless Computing",
         "Go (Golang)",
         "Python",
+        "Django",
         "Redis",
         "Infrastructure as Code (IaC)",
+        "Terraform",
         "AWS CDK",
         "Docker",
         "Cloud Cost Optimization (FinOps)"

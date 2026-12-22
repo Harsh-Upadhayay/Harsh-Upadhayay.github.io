@@ -187,14 +187,16 @@ export default function Projects() {
                             Live Demo
                           </a>
                         )}
-                        <a
-                          href={project.repo}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={`text-center block font-mono text-[10px] uppercase tracking-widest text-[#1a1a1a] hover:text-[#d44d2e] border border-[#1a1a1a]/15 hover:border-[#d44d2e]/30 py-3 bg-white hover:bg-zinc-50 transition-all font-bold ${project.live ? 'flex-1' : 'w-full'}`}
-                        >
-                          Source Code
-                        </a>
+                        {project.repo && (
+                          <a
+                            href={project.repo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`text-center block font-mono text-[10px] uppercase tracking-widest text-[#1a1a1a] hover:text-[#d44d2e] border border-[#1a1a1a]/15 hover:border-[#d44d2e]/30 py-3 bg-white hover:bg-zinc-50 transition-all font-bold ${project.live ? 'flex-1' : 'w-full'}`}
+                          >
+                            Source Code
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -240,7 +242,7 @@ export default function Projects() {
             designMode === 'swiss' ? 'bg-rose-600' : 'bg-amber-500'
           }`} />
           <p className={`mt-4 ${styles.textMuted}`}>
-            Side projects where I go deep on the backend and infrastructure I care about — a Go rate limiter on AWS, a self-hosted homelab, an LLM-powered scraper, and a live offline-first app.
+            Side projects where I go deep on the backend and infrastructure I care about — a Kubernetes homelab, a Go rate limiter, an LLM-powered scraper, and a live offline-first app.
           </p>
         </div>
 
@@ -351,19 +353,21 @@ export default function Projects() {
                             <ExternalLink className="w-4 h-4" />
                           </a>
                         )}
-                        <a
-                          href={project.repo}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={`p-1.5 rounded-lg border transition-all ${
-                            designMode === 'swiss'
-                              ? 'bg-zinc-50 border-zinc-250 text-zinc-700 hover:border-zinc-400 hover:bg-zinc-100 hover:text-zinc-950'
-                              : 'bg-black border-current/10 hover:border-current/20 text-current hover:bg-black/40'
-                          }`}
-                          title="View Repository"
-                        >
-                          <Github className="w-4 h-4" />
-                        </a>
+                        {project.repo && (
+                          <a
+                            href={project.repo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`p-1.5 rounded-lg border transition-all ${
+                              designMode === 'swiss'
+                                ? 'bg-zinc-50 border-zinc-250 text-zinc-700 hover:border-zinc-400 hover:bg-zinc-100 hover:text-zinc-950'
+                                : 'bg-black border-current/10 hover:border-current/20 text-current hover:bg-black/40'
+                            }`}
+                            title="View Repository"
+                          >
+                            <Github className="w-4 h-4" />
+                          </a>
+                        )}
                       </div>
                     </div>
 

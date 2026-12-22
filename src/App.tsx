@@ -41,7 +41,7 @@ function AppContent() {
 
   // Set document SEO tags dynamically
   useEffect(() => {
-    document.title = "Harsh Upadhayay — AWS Certified Software Engineer";
+    document.title = "Harsh Upadhayay — Backend & Cloud Engineer (5× AWS Certified)";
     
     // Meta Description
     let metaDesc = document.querySelector('meta[name="description"]');
@@ -50,7 +50,7 @@ function AppContent() {
       metaDesc.setAttribute('name', 'description');
       document.head.appendChild(metaDesc);
     }
-    metaDesc.setAttribute('content', "Personal portfolio of Harsh Upadhayay, an AWS-certified Software Engineer specialising in cloud infrastructure, backend systems, and AI-powered data pipelines. Based in Tokyo, open to global opportunities.");
+    metaDesc.setAttribute('content', "Harsh Upadhayay is a backend & cloud engineer in Tokyo with 3+ years building Python systems on AWS. 5 AWS certifications (2 Professional). Django, Terraform, AWS CDK, and $1,300+/month cut from AWS costs.");
 
     // Meta Keywords
     let metaKeywords = document.querySelector('meta[name="keywords"]');
@@ -144,7 +144,7 @@ function AppContent() {
                 {personalInfo.name}
               </span>
               <p className="text-xs opacity-60 leading-relaxed max-w-sm">
-                Backend & cloud engineer in Tokyo. AWS Solutions Architect & DevOps Professional, building distributed pipelines and cost-efficient infrastructure on AWS.
+                Backend & cloud engineer in Tokyo. AWS Solutions Architect & DevOps Professional, building Python services and AWS infrastructure.
               </p>
             </div>
 

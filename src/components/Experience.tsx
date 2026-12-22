@@ -129,7 +129,7 @@ export default function Experience() {
                 // Render active SMS DataTech project details
                 <div className="space-y-6 animate-fade-in">
                   <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#d44d2e] font-bold block">
-                    Project Milestone 01.0{activeTab + 1}
+                    {smsDataTechExp.role} · {smsDataTechExp.start} – {smsDataTechExp.end}
                   </span>
                   
                   <h3 className="font-editorial text-3xl sm:text-4xl font-bold text-[#1a1a1a] leading-tight my-2">
@@ -226,7 +226,7 @@ export default function Experience() {
             designMode === 'swiss' ? 'bg-rose-600' : 'bg-cyan-500'
           }`} />
           <p className={`mt-4 ${styles.textMuted}`}>
-            A proven track record of designing, deploying, and optimizing critical data systems, cloud architectures, and scraping operations. Currently based full-time in Tokyo, Japan.
+            Three years at SMS DataTech in Tokyo, first as an intern and full-time since October 2024.
           </p>
         </div>
 

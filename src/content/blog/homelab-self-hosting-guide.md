@@ -7,6 +7,8 @@ readTime: "5 min read"
 summary: "How I turned a spare machine into a personal cloud: Traefik as a reverse proxy, Authelia for SSO, Cloudflare Tunnels for zero-open-port access, and lessons learnt managing it like a mini production environment."
 ---
 
+**Update, December 2026:** this post describes the original Docker Compose setup. It now runs on Kubernetes (k3s) with Argo CD. The code is at github.com/Harsh-Upadhayay/homelab-k8s.
+
 ## Why Self-Host
 
 Cloud resources are convenient but they hide the infrastructure layer. After working with AWS professionally, I wanted to understand what's actually underneath — networking, reverse proxies, certificate management, container orchestration — on hardware I controlled and could break without consequences.

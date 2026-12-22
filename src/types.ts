@@ -30,7 +30,7 @@ export interface Certification {
   name: string;
   score: string;
   badge_url: string;
-  certificate_url: string;
+  certificate_url?: string;
 }
 
 export interface ExperienceProject {
@@ -53,7 +53,7 @@ export interface Experience {
 
 export interface Project {
   name: string;
-  repo: string;
+  repo?: string;
   live?: string;
   status: 'Active' | 'In Progress' | 'Completed';
   tech: string[];
@@ -65,6 +65,7 @@ export interface CloudDevOpsSkills {
   aws: string[];
   containers: string[];
   ci_cd: string[];
+  homelab: string[];
   other: string[];
 }
 
