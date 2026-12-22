@@ -38,8 +38,7 @@ export default function Skills() {
     const coreEng = [
       ...skills.languages.primary,
       ...skills.languages.proficient,
-      'FastAPI',
-      'Django'
+      ...skills.frameworks_and_libraries
     ].join(', ');
     
     const infra = [
@@ -53,6 +52,8 @@ export default function Skills() {
       ...skills.message_queues,
       ...skills.cloud_and_devops.other
     ].join(', ');
+
+    const homelab = skills.cloud_and_devops.homelab.join(', ');
 
     return (
       <section 
@@ -69,10 +70,10 @@ export default function Skills() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="border border-[#1a1a1a]/10 p-8 bg-white hover:bg-[#1a1a1a]/[0.01] transition-all animate-fade-in">
               <h3 className="font-mono text-[11px] uppercase tracking-widest text-[#1a1a1a]/50 mb-4 font-bold">
-                Core Engineering
+                Languages &amp; Frameworks
               </h3>
               <p className="font-editorial text-base sm:text-lg text-[#1a1a1a]/80 leading-relaxed font-light">
                 {coreEng}
@@ -81,7 +82,7 @@ export default function Skills() {
 
             <div className="border border-[#1a1a1a]/10 p-8 bg-white hover:bg-[#1a1a1a]/[0.01] transition-all animate-fade-in">
               <h3 className="font-mono text-[11px] uppercase tracking-widest text-[#1a1a1a]/50 mb-4 font-bold">
-                Distributed Infra
+                AWS, IaC &amp; CI/CD
               </h3>
               <p className="font-editorial text-base sm:text-lg text-[#1a1a1a]/80 leading-relaxed font-light">
                 {infra}
@@ -90,10 +91,19 @@ export default function Skills() {
 
             <div className="border border-[#1a1a1a]/10 p-8 bg-white hover:bg-[#1a1a1a]/[0.01] transition-all animate-fade-in">
               <h3 className="font-mono text-[11px] uppercase tracking-widest text-[#1a1a1a]/50 mb-4 font-bold">
-                Systems Edge
+                Data, Queues &amp; Observability
               </h3>
               <p className="font-editorial text-base sm:text-lg text-[#1a1a1a]/80 leading-relaxed font-light">
                 {edge}
+              </p>
+            </div>
+
+            <div className="border border-[#1a1a1a]/10 p-8 bg-white hover:bg-[#1a1a1a]/[0.01] transition-all animate-fade-in">
+              <h3 className="font-mono text-[11px] uppercase tracking-widest text-[#1a1a1a]/50 mb-4 font-bold">
+                Homelab
+              </h3>
+              <p className="font-editorial text-base sm:text-lg text-[#1a1a1a]/80 leading-relaxed font-light">
+                {homelab}
               </p>
             </div>
           </div>
@@ -125,7 +135,7 @@ export default function Skills() {
             designMode === 'swiss' ? 'bg-rose-600' : 'bg-cyan-500'
           }`} />
           <p className={`mt-4 ${styles.textMuted}`}>
-            The languages, frameworks, and AWS services I use in production — grouped by what they actually do.
+            The languages, frameworks, and AWS services I work with. My homelab stack is listed separately.
           </p>
         </div>
 
@@ -275,7 +285,7 @@ export default function Skills() {
                 </div>
 
                 <div>
-                  <span className={`text-[10px] font-mono font-bold uppercase tracking-wider block mb-2 ${styles.textTertiary}`}>CI/CD Engine Room</span>
+                  <span className={`text-[10px] font-mono font-bold uppercase tracking-wider block mb-2 ${styles.textTertiary}`}>IaC &amp; CI/CD</span>
                   <div className="flex flex-wrap gap-1.5">
                     {skills.cloud_and_devops.ci_cd.map(cicd => (
                       <span key={cicd} className={`${styles.badge} w-full text-center`}>
@@ -287,7 +297,7 @@ export default function Skills() {
               </div>
 
               <div className="space-y-2">
-                <span className={`text-[10px] font-mono font-bold uppercase tracking-wider block mb-2 ${styles.textTertiary}`}>System Edge Utilities</span>
+                <span className={`text-[10px] font-mono font-bold uppercase tracking-wider block mb-2 ${styles.textTertiary}`}>Observability</span>
                 <div className="flex flex-col gap-2">
                   {skills.cloud_and_devops.other.map(util => {
                     const isLearning = util.includes('learning');
@@ -304,6 +314,15 @@ export default function Skills() {
                       </span>
                     );
                   })}
+                </div>
+
+                <span className={`text-[10px] font-mono font-bold uppercase tracking-wider block mb-2 pt-2 ${styles.textTertiary}`}>Homelab</span>
+                <div className="flex flex-wrap gap-1.5">
+                  {skills.cloud_and_devops.homelab.map(tool => (
+                    <span key={tool} className={styles.badge}>
+                      {tool}
+                    </span>
+                  ))}
                 </div>
               </div>
 

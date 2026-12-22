@@ -2,70 +2,71 @@ import type { Skills } from '../types';
 
 export const skills: Skills = {
   languages: {
-    primary: ["Python", "Go", "SQL"],
-    proficient: ["C", "C++"]
+    primary: [
+      "Python",
+      "SQL"
+    ],
+    proficient: [
+      "Go",
+      "C++"
+    ]
   },
   frameworks_and_libraries: [
     "Django",
     "Django REST Framework",
-    "FastAPI",
-    "Scrapy",
     "Celery",
+    "Scrapy",
+    "FastAPI",
+    "pytest",
     "Pydantic",
     "Playwright",
     "boto3",
-    "Pandas",
-    "NumPy"
+    "Pandas"
   ],
   databases: [
     "PostgreSQL",
     "MySQL",
-    "Redis",
     "Amazon Aurora",
-    "SQLite",
-    "Qdrant"
+    "Redis"
   ],
   message_queues: [
-    "Apache Kafka",
-    "RabbitMQ"
+    "RabbitMQ",
+    "Apache Kafka"
   ],
   cloud_and_devops: {
     aws: [
       "ECS Fargate",
-      "EC2",
+      "ECR",
       "Lambda",
-      "EventBridge",
-      "SQS",
-      "SNS",
-      "RDS / Aurora",
-      "S3 / Glacier",
+      "API Gateway",
+      "ALB",
       "CloudFront",
+      "Route 53",
+      "VPC",
+      "S3",
+      "EFS",
+      "RDS / Aurora",
+      "KMS",
+      "CloudTrail",
       "IAM",
+      "SSM",
       "Secrets Manager",
-      "CloudWatch",
-      "CDK (IaC)",
-      "CloudFormation",
-      "ELB / ASG",
-      "ElastiCache",
-      "Compute Savings Plans"
+      "EventBridge",
+      "CloudWatch"
     ],
     containers: [
-      "Docker",
-      "Docker Compose"
+      "Docker"
     ],
     ci_cd: [
       "GitHub Actions",
-      "Jenkins"
+      "Terraform",
+      "AWS CDK"
     ],
+    homelab: ["Kubernetes (k3s)", "Argo CD", "Helm", "Ansible", "Longhorn", "Traefik", "cert-manager", "Proxmox"],
     other: [
       "Prometheus",
       "Grafana",
-      "Ollama",
-      "Traefik",
-      "Cloudflare Tunnels",
-      "Linux Administration",
-      "Git & GitHub Version Control",
-      "Terraform"
+      "Loki"
     ]
   }
 };

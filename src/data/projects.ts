@@ -2,32 +2,29 @@ import type { Project } from '../types';
 
 export const projects: Project[] = [
   {
-    name: "Rate Limiter Library (Go)",
-    repo: "https://github.com/Harsh-Upadhayay/ratelimiter",
-    status: "In Progress",
-    tech: ["Go", "Redis", "Docker", "AWS CDK", "ECS Fargate", "ElastiCache", "OpenTelemetry", "CloudWatch", "GitHub Actions"],
-    summary: "A pluggable Go rate-limiter library (Token Bucket + Fixed Window) with swappable in-memory and Redis backends, using atomic Lua scripts to stay correct under concurrent load. Test-driven, k6 load-tested, and shipped through a CI pipeline that stands up real AWS infrastructure to validate, then tears it down — zero cost at rest.",
+    name: "Homelab Kubernetes Platform",
+    repo: "https://github.com/Harsh-Upadhayay/homelab-k8s",
+    status: "Active",
+    tech: ["Kubernetes (k3s)", "Argo CD", "Terraform", "Ansible", "Longhorn", "Traefik", "Cloudflare Tunnel", "Tailscale", "Prometheus", "Grafana", "Loki", "Proxmox"],
+    summary: "A multi-node Kubernetes cluster running on my spare laptops and PCs. It replaced a Docker Compose setup of 50+ containers that had outgrown manual management, and now hosts personal services like Immich and Nextcloud plus the dev and prod environments for my projects.",
     highlights: [
-      "Redis backend uses atomic Lua scripts to guarantee correctness across concurrent clients; pluggable StateStore abstraction swaps backends without touching algorithm code.",
-      "GitHub Actions pipeline runs lint → test → CDK deploy → k6 validate → CDK destroy, so every run benchmarks against live ECS Fargate + Multi-AZ ElastiCache at zero idle cost.",
-      "Infrastructure defined entirely in AWS CDK: VPC, ECS Fargate, Multi-AZ ElastiCache, ALB.",
-      "Benchmarked Token Bucket vs Fixed Window trade-offs with Go's native suite and k6 against both MemoryStore and RedisStore.",
-      "OpenTelemetry instrumentation pushes per-algorithm metrics to Amazon CloudWatch."
+      "Moved a 50+ container Docker Compose setup to multi-node k3s on Proxmox, built with Terraform and 13 Ansible roles.",
+      "Argo CD syncs 26 apps from Git, with Longhorn for distributed storage and Prometheus, Grafana and Loki for monitoring.",
+      "No inbound ports: public traffic comes through Cloudflare Tunnel, private access through Tailscale.",
+      "Traefik with cert-manager TLS; External Secrets pulls secrets from AWS SSM."
     ]
   },
   {
-    name: "Homelab Server",
-    repo: "https://github.com/Harsh-Upadhayay/homelab",
-    live: "https://neovara.uk",
-    status: "Active",
-    tech: ["Docker", "Docker Compose", "Traefik v3", "Authelia", "Cloudflare Tunnels", "Prometheus", "Grafana", "Ollama", "Watchtower", "Linux"],
-    summary: "A self-hosted personal cloud running 15+ services (Nextcloud, Immich, Jellyfin, Ollama, Jenkins) with zero open inbound ports — all traffic egresses through Cloudflare Tunnels with TLS at the edge. Designed, built, and operated end-to-end like a mini production environment, with SSO and full observability.",
+    name: "Ratelimiter",
+    repo: "https://github.com/Harsh-Upadhayay/ratelimiter",
+    status: "In Progress",
+    tech: ["Go", "Redis", "Lua", "net/http"],
+    summary: "An open source (MIT) rate-limiting library for Go. Fixed Window and Token Bucket behind one Limiter interface, with in-memory and Redis backends and net/http middleware.",
     highlights: [
-      "Zero-trust access via Cloudflare Tunnels — no open inbound firewall ports; all traffic egresses through Cloudflare with TLS at edge.",
-      "Authelia OIDC single sign-on across every service with group-based access policies (admin/editor/viewer) and per-host session cookies.",
-      "Full observability stack: Prometheus + Grafana with cAdvisor (container), Node Exporter (host), and NVIDIA DCGM Exporter (GPU).",
-      "Watchtower drives health-gated, zero-downtime image updates; the entire 15+ service stack is one Docker Compose definition behind a Makefile workflow.",
-      "Hardened by default: no-new-privileges on all containers, read-only filesystems where possible, scoped Docker network isolation."
+      "Algorithms sit behind a pure Decide(now, state) contract and a pluggable StateStore (Get + CompareAndSwap), which keeps storage out of the logic and makes tests deterministic.",
+      "Stays correct under concurrent writes with a bounded CAS retry loop in memory and atomic Lua on Redis, using Redis TIME as the clock.",
+      "Added a lock-striped store after benchmarks showed mutex contention.",
+      "Middleware supports a fail-open or fail-closed policy when the limiter errors."
     ]
   },
   {
@@ -42,7 +39,7 @@ export const projects: Project[] = [
       "FSRS scheduling (ts-fsrs) for imported Anki decks — a modern algorithm superseding SM-2.",
       "Anki .apkg import pipeline parses ZIP archives of SQLite databases and zstd-compressed media.",
       "Lean Go 1.22 backend on standard net/http with SQLite via modernc.org/sqlite (no cgo, no ORM) and bcrypt auth.",
-      "Installable PWA with service-worker app-shell caching; self-hosted behind Traefik with Watchtower auto-updates."
+      "Installable PWA with service-worker app-shell caching; self-hosted behind Traefik."
     ]
   },
   {
@@ -72,7 +69,6 @@ export const projects: Project[] = [
   },
   {
     name: "BlueStar Multi-Service Website",
-    repo: "https://github.com/Harsh-Upadhayay/BlueStar",
     status: "Completed",
     tech: ["Node.js", "Express", "Docker", "Docker Compose"],
     summary: "A paid client build for BlueStar, a local provider of bike rentals, laundry, and food delivery: three service verticals in one Node.js app, with auth, order management, an admin dashboard, and real-time order status — built, deployed, and delivered for a paying customer.",

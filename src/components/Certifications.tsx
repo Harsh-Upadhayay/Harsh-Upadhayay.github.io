@@ -112,14 +112,16 @@ export default function Certifications() {
                       >
                         Credly
                       </a>
-                      <a 
-                        href={cert.certificate_url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-mono text-[9px] uppercase tracking-wider text-[#1a1a1a]/60 hover:text-[#d44d2e] transition-colors border border-[#1a1a1a]/15 px-2 py-1 bg-white shadow-xs"
-                      >
-                        PDF
-                      </a>
+                      {cert.certificate_url && (
+                        <a 
+                          href={cert.certificate_url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-mono text-[9px] uppercase tracking-wider text-[#1a1a1a]/60 hover:text-[#d44d2e] transition-colors border border-[#1a1a1a]/15 px-2 py-1 bg-white shadow-xs"
+                        >
+                          PDF
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -209,22 +211,24 @@ export default function Certifications() {
                     <ArrowUpRight className="w-3 h-3 opacity-60" />
                   </a>
                   
-                  <a
-                    href={cert.certificate_url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`w-full text-xs font-medium font-sans py-2 px-3 rounded border flex items-center justify-between transition-colors ${
-                      designMode === 'swiss'
-                        ? 'bg-zinc-50 border-zinc-200 text-zinc-700 hover:bg-zinc-100 hover:text-zinc-950'
-                        : 'bg-black/30 border-current/10 hover:border-current/20 text-current hover:bg-black/50'
-                    }`}
-                  >
-                    <span className="flex items-center gap-1.5 opacity-80">
-                      <FileText className="w-3.5 h-3.5" />
-                      Certificate PDF
-                    </span>
-                    <ArrowUpRight className="w-3 h-3 opacity-60" />
-                  </a>
+                  {cert.certificate_url && (
+                    <a
+                      href={cert.certificate_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`w-full text-xs font-medium font-sans py-2 px-3 rounded border flex items-center justify-between transition-colors ${
+                        designMode === 'swiss'
+                          ? 'bg-zinc-50 border-zinc-200 text-zinc-700 hover:bg-zinc-100 hover:text-zinc-950'
+                          : 'bg-black/30 border-current/10 hover:border-current/20 text-current hover:bg-black/50'
+                      }`}
+                    >
+                      <span className="flex items-center gap-1.5 opacity-80">
+                        <FileText className="w-3.5 h-3.5" />
+                        Certificate PDF
+                      </span>
+                      <ArrowUpRight className="w-3 h-3 opacity-60" />
+                    </a>
+                  )}
                 </div>
               </div>
             );

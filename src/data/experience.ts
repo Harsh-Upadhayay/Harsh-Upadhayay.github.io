@@ -4,38 +4,49 @@ export const experiences: Experience[] = [
   {
     company: "SMS DataTech",
     location: "Tokyo, Japan",
-    role: "Software Engineer (Promoted from Intern)",
+    role: "Backend & Cloud Engineer (intern until Sep 2024)",
     start: "July 2023",
     end: "Present",
     projects: [
       {
-        name: "AI Scraping Platform — Hawk AI & Missuri",
-        summary: "Greenfield AI-powered web scraping suite. Architected the core system and managed the entire cloud deployment from scratch.",
-        team: "3 FTEs, 4 Interns, 1 PM",
-        tech: ["AWS CDK", "ECS Fargate/Spot", "Lambda", "EventBridge", "RDS", "Python", "Django", "Celery", "RabbitMQ", "Redis", "LLMs", "Firecrawl API"],
+        name: "PWM: Internal Password Manager",
+        summary: "Company-wide password manager, launched in November 2026. I built it end to end: backend, encryption, infrastructure and CI/CD.",
+        team: "Sole engineer",
+        tech: ["Python", "Django", "Django REST Framework", "AWS KMS", "Terraform", "ECS", "RDS", "CloudTrail", "GitHub Actions", "pytest"],
         highlights: [
-          "Designed a dual-engine scraper suite orchestrating dynamic URL extraction, crawling, semantic ranking, and LLM-driven schema generation.",
-          "Built a resilient async orchestration layer with parallel task batching, automated retries, and Dead Letter Queues for fault tolerance.",
-          "Managed all cloud infrastructure as code with AWS CDK; deployed containerised microservices in a secure, highly available VPC.",
-          "Profiled Celery tasks into performance tiers and routed them to right-sized ECS task definitions via RabbitMQ, maximising resource efficiency.",
-          "Cut compute costs by deploying Celery workers on ECS Fargate Spot instances with strict task idempotency.",
-          "Built a custom auto-scaling solution for Fargate using AWS Lambda + EventBridge.",
-          "Enforced security best practices: Secrets Manager for credentials, encrypted S3 for config, strict VPC security-group isolation.",
-          "Mentored 4 interns through the implementation phase via continuous PR reviews."
+          "Built the Django/DRF backend in Python end to end: REST API, encryption and audit logic, and scheduled jobs.",
+          "Encrypted every record with AWS KMS envelope encryption and made TOTP 2FA mandatory.",
+          "Wrote a daily CloudTrail reconciliation that makes every decryption attributable.",
+          "Provisioned it with Terraform: ECS, RDS with enforced TLS, KMS and least-privilege IAM.",
+          "Gated every PR in GitHub Actions on Ruff, mypy and 282 pytest tests.",
+          "Wrote the AWS threat model and 26 architecture decision records."
         ]
       },
       {
-        name: "AWS Cloud Administration & Optimisation",
-        summary: "One of two primary AWS Administrators for the engineering team, driving continuous infrastructure optimisation.",
-        team: "2 Administrators",
-        tech: ["EC2", "S3", "CloudFront", "Aurora", "Glacier", "IAM", "Compute Savings Plans", "CloudWatch", "SQL", "Python"],
+        name: "ScrapingAI: B2B SaaS Data-Extraction API",
+        summary: "A distributed, AI-powered scraping suite. I co-designed the architecture with 2 engineers and own its AWS infrastructure and CI/CD.",
+        team: "About 12 engineers",
+        tech: ["Python", "Django", "Django REST Framework", "Celery", "RabbitMQ", "AWS CDK", "ECS Fargate Spot", "Lambda", "ALB", "SSM", "GitHub Actions"],
         highlights: [
-          "Reduced overall AWS compute costs by $500/month by analysing contracts and purchasing Compute Savings Plans.",
-          "Slashed Aurora RDS costs for the Sony project by 50% ($500/month) by identifying and remediating a bloated 1.2 TB table.",
-          "Engineered a non-blocking, batched deletion script over 3 days, shrinking the active table from 1.2 TB to 200 GB with zero service disruption.",
-          "Exported the full Aurora snapshot to S3 Glacier Deep Archive, satisfying data-retention requirements at minimal cost.",
-          "Led incident response for live outages across CloudFront, S3, and EC2.",
-          "Standardised ARM-based Graviton instances for new architectures to maximise price-performance."
+          "Owned its AWS infrastructure in CDK (ECS Fargate, ALB, SSM) and built Python API features in the Django/DRF backend.",
+          "Built the Celery task layer: per-module queues and routing generated from one task map, late acks with requeue on worker loss, soft and hard time limits, and retries with backoff and jitter.",
+          "Made the async pipeline fault tolerant on RabbitMQ quorum queues, parking poison messages after a delivery limit instead of letting crashed tasks loop forever.",
+          "Cut idle compute to zero with a Lambda autoscaler that scales 4 Fargate Spot worker tiers from queue depth.",
+          "Saved $300+/month in NAT charges by routing ECR image pulls through an S3 gateway endpoint.",
+          "Reviewed and merged 104 PRs, 50 of them from 9 teammates, the second most on the team."
+        ]
+      },
+      {
+        name: "AWS Administration & Cost Optimisation",
+        summary: "Primary cloud administrator for the engineering team. Cut AWS spend by $1,300+/month in total, including the $300+ NAT saving on ScrapingAI.",
+        team: "2 Administrators",
+        tech: ["Savings Plans", "Graviton", "Fargate Spot", "Aurora", "S3 Glacier", "CloudFront", "IAM", "Lambda", "API Gateway", "Terraform", "Slack"],
+        highlights: [
+          "Cut AWS spend by $1,000+/month with Savings Plans, a Graviton migration and Spot.",
+          "Halved RDS cost by shrinking a 1.2 TB Aurora table 83% with a batched deletion and zero downtime.",
+          "Exported the full Aurora snapshot to S3 Glacier Deep Archive to meet data-retention requirements.",
+          "Built CostBot (Slack, API Gateway, Lambda, Terraform, 128 tests) to give sales per-project AWS costs.",
+          "Led incident response for live outages across CloudFront, S3, and EC2."
         ]
       },
       {
@@ -46,7 +57,7 @@ export const experiences: Experience[] = [
         highlights: [
           "Co-architected the initial system; built backend and database using Django to ingest and normalise Scrapy logs.",
           "Upgraded to an async metric collection pipeline with Apache Kafka for scalable throughput.",
-          "Automated anomaly alerts vs 7-day historical averages, reducing MTTD from 30 min → 1 min.",
+          "Cut MTTD from 1 day to under a minute with push metrics on Kafka and automated alerts against 7-day averages.",
           "Eliminated all client-reported escaped defects by automating sample-data verification.",
           "Decreased MTTR by 30 min per incident via centralised collection stats and logs.",
           "Dropped code-update verification time from 30 min → 1 min through consolidated report generation.",

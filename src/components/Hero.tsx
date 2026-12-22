@@ -68,7 +68,7 @@ export default function Hero() {
                   Backends that scale. <span className="italic font-light">Bills that don't.</span>
                 </h1>
                 <p className="font-editorial text-lg sm:text-2xl text-[#1a1a1a]/80 leading-relaxed font-light italic mt-6 max-w-3xl">
-                  Backend &amp; cloud engineer with 2+ years building distributed pipelines and production AWS infrastructure for enterprise clients including Sony. Five AWS certifications, two at Professional tier.
+                  Backend &amp; cloud engineer with 3+ years building distributed pipelines and production AWS infrastructure for enterprise clients including Sony. Five AWS certifications, two at Professional tier.
                 </p>
               </div>
 
@@ -76,15 +76,15 @@ export default function Hero() {
               <div className="grid grid-cols-3 gap-6 pt-6 border-t-2 border-[#1a1a1a]">
                 <div>
                   <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#1a1a1a]/60 block mb-2 font-bold">Certifications</span>
-                  <div className="font-editorial text-4xl sm:text-5xl font-bold text-[#1a1a1a]">05</div>
+                  <div className="font-editorial text-3xl sm:text-5xl font-bold text-[#1a1a1a]">05</div>
                 </div>
                 <div>
                   <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#1a1a1a]/60 block mb-2 font-bold">Exp (Years)</span>
-                  <div className="font-editorial text-4xl sm:text-5xl font-bold text-[#1a1a1a]">02+</div>
+                  <div className="font-editorial text-3xl sm:text-5xl font-bold text-[#1a1a1a]">03+</div>
                 </div>
                 <div>
                   <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#1a1a1a]/60 block mb-2 font-bold">Cloud Cut /mo</span>
-                  <div className="font-editorial text-4xl sm:text-5xl font-bold text-[#1a1a1a]">$1K</div>
+                  <div className="font-editorial text-3xl sm:text-5xl font-bold text-[#1a1a1a]">$1.3K+</div>
                 </div>
               </div>
             </div>
@@ -223,11 +223,11 @@ export default function Hero() {
                 <div className={`text-xs ${styles.textTertiary}`}>AWS Certs · 2 Pro</div>
               </div>
               <div>
-                <div className={`text-2xl font-bold font-mono ${getMetricAccent(1)}`}>~$1K/mo</div>
+                <div className={`text-2xl font-bold font-mono ${getMetricAccent(1)}`}>$1.3K+/mo</div>
                 <div className={`text-xs ${styles.textTertiary}`}>Cloud Cost Cut</div>
               </div>
               <div>
-                <div className={`text-2xl font-bold font-mono ${getMetricAccent(2)}`}>2+ Yrs</div>
+                <div className={`text-2xl font-bold font-mono ${getMetricAccent(2)}`}>3+ Yrs</div>
                 <div className={`text-xs ${styles.textTertiary}`}>Production Exp</div>
               </div>
             </div>
@@ -370,7 +370,7 @@ export default function Hero() {
     "AWS-DevOps-Engineer-Professional"
   ],
   "Specialties": [
-    "Distributed-Scraping-Engines",
+    "Python-Django-Backends",
     "Cloud-Cost-FinOps",
     "Asynchronous-Pipelines"
   ]
@@ -421,10 +421,10 @@ export default function Hero() {
                 }`}>
                   <span className="opacity-40">$</span> <span className="opacity-60">cat system_stats.log</span>
                   <div className="grid grid-cols-2 gap-y-1 gap-x-4 mt-1 opacity-70">
-                    <div>LANGS: <span className="text-current font-bold">Go, Python, SQL</span></div>
+                    <div>LANGS: <span className="text-current font-bold">Python, SQL, Go</span></div>
                     <div>DATABASES: <span className="text-current font-bold">PostgreSQL, Redis</span></div>
-                    <div>QUEUES: <span className="text-current font-bold">Kafka, Celery</span></div>
-                    <div>IaC: <span className="text-current font-bold">AWS CDK</span></div>
+                    <div>QUEUES: <span className="text-current font-bold">RabbitMQ, Kafka</span></div>
+                    <div>IaC: <span className="text-current font-bold">Terraform, CDK</span></div>
                   </div>
                 </div>
               </div>
